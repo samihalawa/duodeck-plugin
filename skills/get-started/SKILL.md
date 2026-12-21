@@ -19,7 +19,7 @@ Use this skill whenever someone installs DuoDeck, sets up remote Mac control for
    - In **System Settings › Privacy & Security**, grant **Screen Recording** (to capture screenshots) and **Accessibility** (to click, drag, scroll, and type).
 2. **Turn on Remote Control (MCP)**
    - In **DuoDeck Host › Assistant**, toggle **Remote Control (MCP)** on.
-   - Your Mac maintains an outbound WebSocket to `https://duodeck.megawebs.com/relay/host` — no port forwarding or VPN is required.
+   - Your Mac maintains an outbound WebSocket to `wss://duodeck.megawebs.com/relay/host` — no port forwarding or VPN is required.
    - Click **Copy URL** to get your private endpoint: `https://duodeck.megawebs.com/mcp/<token>`. The token is the final path segment and can also be sent as `Authorization: Bearer <token>` to `https://duodeck.megawebs.com/mcp`.
 3. **Connect your AI client**
    - **Plugin token prompt (recommended):** When installing the plugin in Claude, enter the token segment after `/mcp/` in the **DuoDeck MCP Token** field (`sensitive: true`). No environment variable export is needed.
@@ -27,6 +27,7 @@ Use this skill whenever someone installs DuoDeck, sets up remote Mac control for
      ```sh
      claude mcp add --transport http duodeck https://duodeck.megawebs.com/mcp/<token>
      ```
+   - **Hosted web connectors (Claude.ai / ChatGPT):** Use the **DuoDeck MCP Token** field (`userConfig`, `sensitive: true`) when prompted on install, or add your private connector URL directly where supported. Shell environment variables are only for local CLI configurations.
    - **Codex (`~/.codex/config.toml`):**
      ```toml
      [mcp_servers.duodeck]
@@ -48,7 +49,7 @@ Always run these two read-only calls first before attempting any click or key ch
    - `frontmost_app` and `lock_state` (`unlocked` vs `locked`)
 2. Call `screenshot` (no arguments for the main display, or pass `display_id` from `screen_info`) and confirm you receive a JPEG image with matching pixel dimensions.
 
-If both succeed, tell the user their Mac is connected, name the display resolution, frontmost app, and lock state, and remind them they can press **Esc twice** on their Mac anytime to stop agent activity.
+If both succeed, tell the user their Mac is connected, name the display resolution, frontmost app, and lock state, and remind them of the stop controls: press **Esc twice** on the Mac to cancel an active built-in visual-agent (`act` / Assistant) run, or toggle off **Remote Control (MCP)** (or click **Revoke & Disable**) in **DuoDeck Host › Assistant** to halt all external MCP calls immediately.
 
 ## Safety Rules
 

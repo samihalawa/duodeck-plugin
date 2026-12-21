@@ -1,6 +1,6 @@
 {
   "name": "duodeck",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "description": "See and control your Mac safely over DuoDeck Host's Streamable HTTP MCP server, with guided onboarding and screenshot-first GUI workflows.",
   "author": {
     "name": "Agents AI Ltd.",
@@ -23,7 +23,7 @@
   "interface": {
     "displayName": "DuoDeck",
     "shortDescription": "Control your Mac via visual MCP tools",
-    "longDescription": "Connect Codex, ChatGPT, Claude, or Cursor to your Mac running DuoDeck Host over a private Streamable HTTP MCP endpoint. Capture screenshots, inspect displays and lock state, locate UI elements, answer questions about the screen, click, drag, scroll, type text, press key chords, or run visual GUI goals with double-Esc emergency stop.",
+    "longDescription": "Connect Codex, ChatGPT, Claude, or Cursor to your Mac running DuoDeck Host over a private Streamable HTTP MCP endpoint. Capture screenshots, inspect displays and lock state, locate UI elements, answer questions about the screen, click, drag, scroll, type text, press key chords, or run visual GUI goals. Press Esc twice on the Mac to stop active act/Assistant runs, or toggle off Remote Control (MCP) to halt all external MCP calls.",
     "developerName": "Agents AI Ltd.",
     "category": "Productivity",
     "capabilities": [

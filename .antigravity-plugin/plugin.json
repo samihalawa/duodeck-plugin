@@ -1,6 +1,6 @@
 {
   "name": "duodeck",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "description": "See and control your Mac safely over DuoDeck Host's Streamable HTTP MCP server, with guided onboarding and screenshot-first GUI workflows.",
   "author": {
     "name": "Agents AI Ltd.",
