@@ -1,0 +1,46 @@
+{
+  "name": "duodeck",
+  "version": "1.5.1",
+  "description": "See and control your Mac safely over DuoDeck Host's Streamable HTTP MCP server, with guided onboarding and screenshot-first GUI workflows.",
+  "author": {
+    "name": "Agents AI Ltd.",
+    "email": "support@megawebs.com"
+  },
+  "homepage": "https://duodeck.megawebs.com",
+  "repository": "https://github.com/samihalawa/2026-CODEX-DuoDeck",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mac",
+    "macos",
+    "remote-control",
+    "computer-use",
+    "mcp",
+    "gui-agent",
+    "duodeck"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "DuoDeck",
+    "shortDescription": "Control your Mac via visual MCP tools",
+    "longDescription": "Connect Codex, ChatGPT, Claude, or Cursor to your Mac running DuoDeck Host over a private Streamable HTTP MCP endpoint. Capture screenshots, inspect displays and lock state, locate UI elements, answer questions about the screen, click, drag, scroll, type text, press key chords, or run visual GUI goals with double-Esc emergency stop.",
+    "developerName": "Agents AI Ltd.",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://duodeck.megawebs.com",
+    "supportURL": "https://duodeck.megawebs.com/support",
+    "privacyPolicyURL": "https://duodeck.megawebs.com/privacy",
+    "termsOfServiceURL": "https://duodeck.megawebs.com/terms",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Check my Mac's screen info and take a screenshot with DuoDeck.",
+      "Help me get started connecting DuoDeck Host.",
+      "Inspect my Mac screen and tell me what is currently open."
+    ]
+  }
+}

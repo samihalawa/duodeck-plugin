@@ -1,0 +1,14 @@
+{
+  "name": "duodeck",
+  "version": "1.5.1",
+  "description": "See and control your Mac safely over DuoDeck Host's Streamable HTTP MCP server, with guided onboarding and screenshot-first GUI workflows.",
+  "author": {
+    "name": "Agents AI Ltd.",
+    "email": "support@megawebs.com"
+  },
+  "homepage": "https://duodeck.megawebs.com",
+  "repository": "https://github.com/samihalawa/2026-CODEX-DuoDeck",
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "mcpServers": "./mcp_config.json"
+}

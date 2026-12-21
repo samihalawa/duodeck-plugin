@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "duodeck": {
+      "type": "streamable-http",
+      "url": "https://duodeck.megawebs.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DUODECK_MCP_TOKEN}"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "duodeck",
+  "version": "1.5.1",
+  "description": "See and control your Mac safely from ChatGPT, Claude, Codex, and Cursor using DuoDeck Host's remote Streamable HTTP MCP server.",
+  "author": {
+    "name": "Agents AI Ltd.",
+    "email": "support@megawebs.com"
+  },
+  "homepage": "https://duodeck.megawebs.com",
+  "repository": "https://github.com/samihalawa/2026-CODEX-DuoDeck",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mac",
+    "macos",
+    "remote-control",
+    "computer-use",
+    "screen-capture",
+    "gui-agent",
+    "mcp",
+    "automation",
+    "midscene",
+    "duodeck"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DuoDeck",
+        "shortDescription": "Control your Mac via visual MCP tools",
+        "longDescription": "Connect ChatGPT, Claude, Codex, or Cursor directly to your Mac running DuoDeck Host over a private Streamable HTTP MCP endpoint. Inspect displays and lock state, capture live screenshots, locate UI elements, answer questions about what is on screen, click, drag, scroll, type Unicode text, press key chords, or run a visual GUI goal. Includes a guided get-started skill, safe screenshot-first control workflow, and double-Esc emergency stop on the Mac.",
+        "developerName": "Agents AI Ltd.",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive",
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://duodeck.megawebs.com",
+        "supportURL": "https://duodeck.megawebs.com/support",
+        "privacyPolicyURL": "https://duodeck.megawebs.com/privacy",
+        "termsOfServiceURL": "https://duodeck.megawebs.com/terms",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/icon.png",
+        "defaultPrompt": [
+          "Check my Mac's screen info and take a screenshot with DuoDeck.",
+          "Help me get started connecting DuoDeck Host to this assistant.",
+          "Look at what is currently on my Mac screen and tell me what needs attention."
+        ]
+      }
+    }
+  }
+}
