@@ -17,7 +17,7 @@ Control your Mac safely from **ChatGPT**, **Claude**, **Codex**, **Cursor**, and
    ```sh
    /plugin install duodeck --marketplace samihalawa/duodeck-plugin
    ```
-   Set `DUODECK_MCP_TOKEN` to the token segment after `/mcp/` — or pass the full URL `https://duodeck.megawebs.com/mcp/<token>` directly in Claude Code / Codex / Cursor:
+   When prompted in Claude, paste the token segment after `/mcp/` into **DuoDeck MCP Token** — or pass the full URL `https://duodeck.megawebs.com/mcp/<token>` directly in Claude Code / Codex / Cursor:
    ```sh
    claude mcp add --transport http duodeck https://duodeck.megawebs.com/mcp/<token>
    ```

@@ -22,7 +22,7 @@ Use this skill whenever someone installs DuoDeck, sets up remote Mac control for
    - Your Mac maintains an outbound WebSocket to `https://duodeck.megawebs.com/relay/host` — no port forwarding or VPN is required.
    - Click **Copy URL** to get your private endpoint: `https://duodeck.megawebs.com/mcp/<token>`. The token is the final path segment and can also be sent as `Authorization: Bearer <token>` to `https://duodeck.megawebs.com/mcp`.
 3. **Connect your AI client**
-   - **Plugin environment variable (recommended):** Set `DUODECK_MCP_TOKEN` to the token segment copied from DuoDeck Host, keeping the plugin's `https://duodeck.megawebs.com/mcp` endpoint.
+   - **Plugin token prompt (recommended):** When installing the plugin in Claude, enter the token segment after `/mcp/` in the **DuoDeck MCP Token** field (`sensitive: true`). No environment variable export is needed.
    - **Claude Code direct URL:**
      ```sh
      claude mcp add --transport http duodeck https://duodeck.megawebs.com/mcp/<token>

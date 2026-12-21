@@ -1,7 +1,7 @@
 {
   "name": "duodeck",
   "displayName": "DuoDeck",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "See and control your Mac safely over DuoDeck Host's Streamable HTTP MCP server, with guided onboarding and screenshot-first GUI workflows.",
   "author": {
     "name": "Agents AI Ltd.",
@@ -19,8 +19,16 @@
     "gui-agent",
     "duodeck"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://duodeck.megawebs.com/support",
   "privacyPolicyUrl": "https://duodeck.megawebs.com/privacy",
-  "supportUrl": "https://duodeck.megawebs.com/support"
+  "supportUrl": "https://duodeck.megawebs.com/support",
+  "userConfig": {
+    "mcp_token": {
+      "type": "string",
+      "title": "DuoDeck MCP Token",
+      "description": "Private per-Mac token from DuoDeck Host > Assistant > Remote Control (MCP). Copy only the token segment after /mcp/.",
+      "sensitive": true
+    }
+  }
 }
